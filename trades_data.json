@@ -1,5 +1,35 @@
 {
-  "active": [],
+  "active": [
+    {
+      "id": "CAKEUSDT_1d_1796490109",
+      "symbol": "CAKEUSDT",
+      "base": "CAKE",
+      "timeframe": "1d",
+      "strategy": "🐋⚡ إشارة حيتان استباقية (Grade S+ VIP): Whale Accumulation Pre-Pump",
+      "entry_date": "2026-12-05 17:01",
+      "entry_price": 1.24,
+      "support_level": 1.155,
+      "stop_loss": 1.15038,
+      "tp1": 1.37443,
+      "tp2": 1.46405,
+      "sl_pct": 7.2274193548387125,
+      "tp1_pct": 10.841129032258069,
+      "tp2_pct": 18.06854838709678,
+      "status": "ACTIVE",
+      "highest_price": 1.24,
+      "lowest_price": 1.239,
+      "current_price": 1.239,
+      "pnl_pct": -0.0806451612903137,
+      "closed_date": null,
+      "result_reason": null,
+      "testnet_order_id": null,
+      "testnet_qty": 0.0,
+      "testnet_cost": 0.0,
+      "testnet_avg_price": 0.0,
+      "testnet_sell_order_id": null,
+      "testnet_realized_usdt": null
+    }
+  ],
   "closed": [
     {
       "id": "DOTUSDT_1d_1792624311",
